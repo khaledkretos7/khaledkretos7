@@ -51,4 +51,4 @@ I'm a flexible engineer: my core is .NET, but I pick up whatever stack the probl
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/khaled-abd-elmgied/)
 [![Email](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:kh.abdelmgeed@gmail.com)
-[![CV](https://img.shields.io/badge/Download_CV-512BD4?style=flat-square&logo=readthedocs&logoColor=white)](https://drive.google.com/drive/my-drive?q=sharedwith:public%20parent:0AMS4HCaTNBqIUk9PVA%20sharedwith:CgJtZSgH)
+[![CV](https://img.shields.io/badge/Download_CV-512BD4?style=flat-square&logo=readthedocs&logoColor=white)](https://drive.google.com/drive/folders/1Qu2veI_98yAQwUTARnUvrD-kccMSvogC?usp=sharing)
