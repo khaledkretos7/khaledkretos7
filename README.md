@@ -43,3 +43,12 @@ I'm a flexible engineer: my core is .NET, but I pick up whatever stack the probl
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
 ![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white)
+---
+
+## 📫 Let's Connect
+
+![Open to work](https://img.shields.io/badge/Open_to_Work-Software_Engineer_|_.NET_Backend-2EA44F?style=flat-square)
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/khaled-abd-elmgied/)
+[![Email](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:kh.abdelmgeed@gmail.com)
+[![CV](https://img.shields.io/badge/Download_CV-512BD4?style=flat-square&logo=readthedocs&logoColor=white)](https://drive.google.com/drive/my-drive?q=sharedwith:public%20parent:0AMS4HCaTNBqIUk9PVA%20sharedwith:CgJtZSgH)
